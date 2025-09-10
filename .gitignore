@@ -1,0 +1,3 @@
+# Server config and caches
+**/__pycache__
+.mypy_cache
